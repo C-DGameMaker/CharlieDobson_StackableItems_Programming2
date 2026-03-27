@@ -1,0 +1,140 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Charlie\u0027s Coding Assigments\\CharlieDobson_StackableItems_Programming2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{69840E56-E3A2-4D3B-BC0B-8D9753253945}|CharlieDobson_StackableItems_Programming2\\CharlieDobson_StackableItems_Programming2.csproj|c:\\charlie\u0027s coding assigments\\charliedobson_stackableitems_programming2\\charliedobson_stackableitems_programming2\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69840E56-E3A2-4D3B-BC0B-8D9753253945}|CharlieDobson_StackableItems_Programming2\\CharlieDobson_StackableItems_Programming2.csproj|solutionrelative:charliedobson_stackableitems_programming2\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69840E56-E3A2-4D3B-BC0B-8D9753253945}|CharlieDobson_StackableItems_Programming2\\CharlieDobson_StackableItems_Programming2.csproj|c:\\charlie\u0027s coding assigments\\charliedobson_stackableitems_programming2\\charliedobson_stackableitems_programming2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69840E56-E3A2-4D3B-BC0B-8D9753253945}|CharlieDobson_StackableItems_Programming2\\CharlieDobson_StackableItems_Programming2.csproj|solutionrelative:charliedobson_stackableitems_programming2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69840E56-E3A2-4D3B-BC0B-8D9753253945}|CharlieDobson_StackableItems_Programming2\\CharlieDobson_StackableItems_Programming2.csproj|c:\\charlie\u0027s coding assigments\\charliedobson_stackableitems_programming2\\charliedobson_stackableitems_programming2\\inventoryslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69840E56-E3A2-4D3B-BC0B-8D9753253945}|CharlieDobson_StackableItems_Programming2\\CharlieDobson_StackableItems_Programming2.csproj|solutionrelative:charliedobson_stackableitems_programming2\\inventoryslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69840E56-E3A2-4D3B-BC0B-8D9753253945}|CharlieDobson_StackableItems_Programming2\\CharlieDobson_StackableItems_Programming2.csproj|c:\\charlie\u0027s coding assigments\\charliedobson_stackableitems_programming2\\charliedobson_stackableitems_programming2\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69840E56-E3A2-4D3B-BC0B-8D9753253945}|CharlieDobson_StackableItems_Programming2\\CharlieDobson_StackableItems_Programming2.csproj|solutionrelative:charliedobson_stackableitems_programming2\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69840E56-E3A2-4D3B-BC0B-8D9753253945}|CharlieDobson_StackableItems_Programming2\\CharlieDobson_StackableItems_Programming2.csproj|c:\\charlie\u0027s coding assigments\\charliedobson_stackableitems_programming2\\charliedobson_stackableitems_programming2\\coin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69840E56-E3A2-4D3B-BC0B-8D9753253945}|CharlieDobson_StackableItems_Programming2\\CharlieDobson_StackableItems_Programming2.csproj|solutionrelative:charliedobson_stackableitems_programming2\\coin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69840E56-E3A2-4D3B-BC0B-8D9753253945}|CharlieDobson_StackableItems_Programming2\\CharlieDobson_StackableItems_Programming2.csproj|c:\\charlie\u0027s coding assigments\\charliedobson_stackableitems_programming2\\charliedobson_stackableitems_programming2\\greatsword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69840E56-E3A2-4D3B-BC0B-8D9753253945}|CharlieDobson_StackableItems_Programming2\\CharlieDobson_StackableItems_Programming2.csproj|solutionrelative:charliedobson_stackableitems_programming2\\greatsword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69840E56-E3A2-4D3B-BC0B-8D9753253945}|CharlieDobson_StackableItems_Programming2\\CharlieDobson_StackableItems_Programming2.csproj|c:\\charlie\u0027s coding assigments\\charliedobson_stackableitems_programming2\\charliedobson_stackableitems_programming2\\wizardhat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69840E56-E3A2-4D3B-BC0B-8D9753253945}|CharlieDobson_StackableItems_Programming2\\CharlieDobson_StackableItems_Programming2.csproj|solutionrelative:charliedobson_stackableitems_programming2\\wizardhat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Charlie\u0027s Coding Assigments\\CharlieDobson_StackableItems_Programming2\\CharlieDobson_StackableItems_Programming2\\Program.cs",
+              "RelativeDocumentMoniker": "CharlieDobson_StackableItems_Programming2\\Program.cs",
+              "ToolTip": "C:\\Charlie\u0027s Coding Assigments\\CharlieDobson_StackableItems_Programming2\\CharlieDobson_StackableItems_Programming2\\Program.cs",
+              "RelativeToolTip": "CharlieDobson_StackableItems_Programming2\\Program.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAowFcAAABqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T13:35:19.256Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GreatSword.cs",
+              "DocumentMoniker": "C:\\Charlie\u0027s Coding Assigments\\CharlieDobson_StackableItems_Programming2\\CharlieDobson_StackableItems_Programming2\\GreatSword.cs",
+              "RelativeDocumentMoniker": "CharlieDobson_StackableItems_Programming2\\GreatSword.cs",
+              "ToolTip": "C:\\Charlie\u0027s Coding Assigments\\CharlieDobson_StackableItems_Programming2\\CharlieDobson_StackableItems_Programming2\\GreatSword.cs",
+              "RelativeToolTip": "CharlieDobson_StackableItems_Programming2\\GreatSword.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T13:46:09.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Inventory.cs",
+              "DocumentMoniker": "C:\\Charlie\u0027s Coding Assigments\\CharlieDobson_StackableItems_Programming2\\CharlieDobson_StackableItems_Programming2\\Inventory.cs",
+              "RelativeDocumentMoniker": "CharlieDobson_StackableItems_Programming2\\Inventory.cs",
+              "ToolTip": "C:\\Charlie\u0027s Coding Assigments\\CharlieDobson_StackableItems_Programming2\\CharlieDobson_StackableItems_Programming2\\Inventory.cs",
+              "RelativeToolTip": "CharlieDobson_StackableItems_Programming2\\Inventory.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAswCcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T13:38:42.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InventorySlot.cs",
+              "DocumentMoniker": "C:\\Charlie\u0027s Coding Assigments\\CharlieDobson_StackableItems_Programming2\\CharlieDobson_StackableItems_Programming2\\InventorySlot.cs",
+              "RelativeDocumentMoniker": "CharlieDobson_StackableItems_Programming2\\InventorySlot.cs",
+              "ToolTip": "C:\\Charlie\u0027s Coding Assigments\\CharlieDobson_StackableItems_Programming2\\CharlieDobson_StackableItems_Programming2\\InventorySlot.cs",
+              "RelativeToolTip": "CharlieDobson_StackableItems_Programming2\\InventorySlot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T13:38:32.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WizardHat.cs",
+              "DocumentMoniker": "C:\\Charlie\u0027s Coding Assigments\\CharlieDobson_StackableItems_Programming2\\CharlieDobson_StackableItems_Programming2\\WizardHat.cs",
+              "RelativeDocumentMoniker": "CharlieDobson_StackableItems_Programming2\\WizardHat.cs",
+              "ToolTip": "C:\\Charlie\u0027s Coding Assigments\\CharlieDobson_StackableItems_Programming2\\CharlieDobson_StackableItems_Programming2\\WizardHat.cs",
+              "RelativeToolTip": "CharlieDobson_StackableItems_Programming2\\WizardHat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T13:38:15.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Coin.cs",
+              "DocumentMoniker": "C:\\Charlie\u0027s Coding Assigments\\CharlieDobson_StackableItems_Programming2\\CharlieDobson_StackableItems_Programming2\\Coin.cs",
+              "RelativeDocumentMoniker": "CharlieDobson_StackableItems_Programming2\\Coin.cs",
+              "ToolTip": "C:\\Charlie\u0027s Coding Assigments\\CharlieDobson_StackableItems_Programming2\\CharlieDobson_StackableItems_Programming2\\Coin.cs",
+              "RelativeToolTip": "CharlieDobson_StackableItems_Programming2\\Coin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T13:37:56.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Item.cs",
+              "DocumentMoniker": "C:\\Charlie\u0027s Coding Assigments\\CharlieDobson_StackableItems_Programming2\\CharlieDobson_StackableItems_Programming2\\Item.cs",
+              "RelativeDocumentMoniker": "CharlieDobson_StackableItems_Programming2\\Item.cs",
+              "ToolTip": "C:\\Charlie\u0027s Coding Assigments\\CharlieDobson_StackableItems_Programming2\\CharlieDobson_StackableItems_Programming2\\Item.cs",
+              "RelativeToolTip": "CharlieDobson_StackableItems_Programming2\\Item.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T13:37:46.941Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
